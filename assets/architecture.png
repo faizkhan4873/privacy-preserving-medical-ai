@@ -1,0 +1,35 @@
+                 WebSocket Server
+
+                        │
+
+       ┌────────────────┼────────────────┐
+
+       │                │                │
+
+Hospital A       Hospital B       Hospital C
+
+(Local CNN)      (Local CNN)      (Local CNN)
+
+ Private Data     Private Data     Private Data
+
+       │                │                │
+
+       └────────────────┼────────────────┘
+
+                    FedAvg
+
+                      │
+
+                Global Model
+
+                      │
+
+            Privacy Layer (DP)
+
+                      │
+
+               Streamlit Demo
+
+                      │
+
+            Disease Prediction
