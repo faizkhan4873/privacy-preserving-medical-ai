@@ -1,0 +1,17 @@
+Baseline CNN
+
+Test Accuracy : 0.7660
+Test Loss     : 1.7960
+
+Federated Model
+
+Test Accuracy : 0.7708
+Test Loss     : 1.2412
+
+Communication Rounds : 3
+
+Hospitals : 3
+
+Aggregation : FedAvg + Weighted FedAvg
+
+Privacy Layer : Gaussian Noise Injection
